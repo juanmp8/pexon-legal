@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pexon Marketing: política de privacidade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1d27);--ink:light-dark(#0A2533,#e8f1f4);--muted:light-dark(#4a6270,#a9bfc8);--accent:light-dark(#1B6683,#6CC0DE);--rule:light-dark(#d9e4e9,#1e3a48)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+header{background:#0A2533;color:#F5F9FA;padding:clamp(32px,6vw,72px) max(5vw,16px) clamp(24px,4vw,48px)}
+header .wrap,main{max-width:720px;margin:0 auto}
+.brand{font:700 15px/1 "Red Hat Display",sans-serif;color:#6CC0DE;margin:0 0 14px}
+h1{font:700 clamp(32px,5vw,44px)/1.05 "Red Hat Display",sans-serif;margin:0;text-wrap:balance}
+.meta{margin:14px 0 0;color:#b9d3dc;font-size:15px}
+main{padding:clamp(28px,4vw,56px) max(5vw,16px) 64px}
+h2{font:700 21px/1.25 "Red Hat Display",sans-serif;margin:36px 0 8px}
+li{margin:4px 0}ul{padding-left:1.2em}
+a{color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:16px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule)}
+th{font-weight:600;color:var(--muted)}
+footer{border-top:1px solid var(--rule);margin-top:48px;padding-top:16px;color:var(--muted);font-size:15px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--muted)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<p class="brand">Pexon Labs</p>
+<h1>Pexon Marketing: política de privacidade</h1>
+<p class="meta">Em vigor desde 7 de dezembro de 2026.</p>
+</div></header>
+<main>
+<p>O Pexon Marketing é uma ferramenta interna da Pexon Labs que roda no computador do próprio dono e envia os vídeos curtos dos canais da Pexon Labs para as contas desses canais. Ela não tem usuários de fora: a única pessoa que faz login é o dono das contas.</p>
+
+<h2>1. Os dados que ela recebe do TikTok</h2>
+<table class="stack">
+<thead><tr><th>Dado</th><th>Para quê</th><th>Onde fica</th></tr></thead>
+<tbody>
+<tr><td data-l="Dado">Identificador e nome de exibição da conta (<code>user.info.basic</code>)</td><td data-l="Para quê">Mostrar qual conta está conectada</td><td data-l="Onde fica">No computador do dono</td></tr>
+<tr><td data-l="Dado">Token de acesso e token de renovação</td><td data-l="Para quê">Enviar os vídeos aprovados como rascunho (<code>video.upload</code>)</td><td data-l="Onde fica">No computador do dono, fora de qualquer nuvem</td></tr>
+</tbody>
+</table>
+<p>A ferramenta não lê vídeos, seguidores, mensagens, comentários nem qualquer outro dado da conta.</p>
+
+<h2>2. O que ela envia ao TikTok</h2>
+<p>Só os vídeos que o dono aprovou, como rascunho na caixa de entrada da própria conta. A publicação é feita pelo dono, no aplicativo do TikTok.</p>
+
+<h2>3. Com quem os dados são compartilhados</h2>
+<p>Com ninguém. Os dados não são vendidos, cedidos nem usados para publicidade, e não saem do computador do dono, a não ser nas chamadas à própria API do TikTok.</p>
+
+<h2>4. Por quanto tempo ficam guardados</h2>
+<p>Enquanto a conta estiver conectada. Ao desconectar, os tokens e o nome da conta são apagados do computador.</p>
+
+<h2>5. Como apagar</h2>
+<ul>
+<li>Na ferramenta: IAs, Redes para postar, desconectar o TikTok.</li>
+<li>No TikTok: Configurações e privacidade, Segurança, Aplicativos autorizados, remover o Pexon Marketing.</li>
+</ul>
+
+<h2>6. Segurança</h2>
+<p>Os tokens ficam em arquivos locais, fora do controle de versão, e nunca são exibidos na interface nem gravados em registros.</p>
+
+<h2>7. Mudanças</h2>
+<p>Esta política pode mudar. A data no topo da página mostra a versão em vigor.</p>
+
+<footer>Pexon Labs. Dúvidas sobre privacidade pela mensagem direta do perfil @oduoleo no Instagram ou no TikTok.</footer>
+</main>
+<script>{new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})}</script>
+</body>
+</html>
